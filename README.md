@@ -1,16 +1,28 @@
 # Kocus releases
 
 Public download mirror for Kocus release packages. The source repository is
-private. This repository holds built installers only and carries no source code.
+[Nea541/Kocus](https://github.com/Nea541/Kocus). This repository holds built
+release assets only and carries no source code.
 
-Kocus is a Kotlin Multiplatform translation app for Android, iOS, and desktop.
-Every package below bundles the 461,860,800-byte Hy-MT2 model, so translation
-works offline.
+Kocus is a translation and dictionary reader app. Windows uses the native Rust +
+GPUI host, macOS and iOS use SwiftUI, and Android and Web use Compose
+presentation.
 
 ## Download
 
 Open the [Releases](../../releases) page and pick the asset for your platform.
 Anonymous download works. A GitHub account is not necessary.
+
+### Current Windows release
+
+`Kocus 1.0.40.2` (build `42`) is the current normal Windows x64 portable release:
+
+- Asset: [`Kocus-1.0.40.2-windows-x64.zip`](https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.2/Kocus-1.0.40.2-windows-x64.zip)
+- Size: `39,949,977` bytes
+- SHA-256: `9d31a39eb890a5d58f82b6b0bbc804f51c36af1dfd2e062b2ad7ab89067089fe`
+- The migration bridge `v1.5.0` remains GitHub Release `latest` for legacy 1.4.x clients; installed four-part clients discover `1.0.40.2` from release history.
+
+The table below lists the original multi-platform 1.0.0 packages.
 
 | platform | asset | bytes | sha256 |
 | --- | --- | --- | --- |
@@ -90,5 +102,9 @@ your own identity.
 
 ## Windows
 
-No Windows package is available yet. A `Kocus-<version>-windows-x64.msi` is
-planned for a later release.
+Windows x64 portable releases are published as
+`Kocus-<MAJOR.MINOR.BUILD.REVISION>-windows-x64.zip`. The current Windows
+release is `1.0.40.2`; download it from the [Releases](../../releases) page or
+the direct link above. Extract the ZIP, verify its SHA-256, and run
+`Kocus/Kocus.exe`. Application data is stored under `%USERPROFILE%\.kocus`.
+No MSI or Authenticode-signed build is currently published.
