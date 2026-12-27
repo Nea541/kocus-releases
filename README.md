@@ -15,12 +15,12 @@ Anonymous download works. A GitHub account is not necessary.
 
 ### Current Windows release
 
-`Kocus 1.0.40.2` (build `42`) is the current normal Windows x64 portable release:
+`Kocus 1.0.40.3` (build `43`) is the current normal Windows x64 portable release:
 
-- Asset: [`Kocus-1.0.40.2-windows-x64.zip`](https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.2/Kocus-1.0.40.2-windows-x64.zip)
-- Size: `39,949,977` bytes
-- SHA-256: `9d31a39eb890a5d58f82b6b0bbc804f51c36af1dfd2e062b2ad7ab89067089fe`
-- The migration bridge `v1.5.0` remains GitHub Release `latest` for legacy 1.4.x clients; installed four-part clients discover `1.0.40.2` from release history.
+- Asset: [`Kocus-1.0.40.3-windows-x64.zip`](https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.3/Kocus-1.0.40.3-windows-x64.zip)
+- Size: `39,956,861` bytes
+- SHA-256: `4a7f8355029d29f7d26f40457bc1f801272a4032d30b9c5539570acb8550a2cc`
+- The migration bridge `v1.5.0` remains GitHub Release `latest` for legacy 1.4.x clients; installed four-part clients discover `1.0.40.3` from release history.
 
 The table below lists the original multi-platform 1.0.0 packages.
 
@@ -104,7 +104,7 @@ your own identity.
 
 Windows x64 portable releases are published as
 `Kocus-<MAJOR.MINOR.BUILD.REVISION>-windows-x64.zip`. The current Windows
-release is `1.0.40.2`; download it from the [Releases](../../releases) page or
+release is `1.0.40.3`; download it from the [Releases](../../releases) page or
 the direct link above. Extract the ZIP, verify its SHA-256, and run
 `Kocus/Kocus.exe`. Application data is stored under `%USERPROFILE%\.kocus`.
 No MSI or Authenticode-signed build is currently published.
