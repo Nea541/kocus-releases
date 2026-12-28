@@ -2,7 +2,7 @@
 
 Public download mirror for Kocus release packages. The source repository is
 [Nea541/Kocus](https://github.com/Nea541/Kocus). This repository holds built
-release assets only and carries no source code.
+release assets and a small static update index only, and carries no source code.
 
 Kocus is a translation and dictionary reader app. Windows uses the native Rust +
 GPUI host, macOS and iOS use SwiftUI, and Android and Web use Compose
@@ -12,6 +12,14 @@ presentation.
 
 Open the [Releases](../../releases) page and pick the asset for your platform.
 Anonymous download works. A GitHub account is not necessary.
+
+### Update index
+
+[`Kocus-releases.json`](Kocus-releases.json) is a static index of the latest 20
+stable release tags that publish `Kocus-release.json`. Installed Kocus clients
+use it to discover updates without spending anonymous GitHub REST API quota. It
+contains no source code, account data or secrets and is refreshed after each
+release.
 
 ### Current Windows release
 
