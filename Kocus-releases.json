@@ -2,6 +2,37 @@
   "schema_version": 1,
   "releases": [
     {
+      "tag_name": "v1.0.40.11",
+      "html_url": "https://github.com/Nea541/kocus-releases/releases/tag/v1.0.40.11",
+      "body": "# Kocus 1.0.40.11 - Windows GPUI Dictionary Toolbar & Entry HIG Release\n\nKocus `1.0.40.11`（build `51`）是迁移桥 `v1.5.0` 之后的 Windows x64 portable stable release。本版本把 Dictionary Entry 的 Word structure 从顶部概览卡迁移到 Entry toolbar 的 tooltip/popover，并合入 #1614、#1616、#1618 的词条页 Apple HIG 改进。\n\nSource: `Nea541/Kocus` `main` commit `897c93a31b359965a8d4fed0d76e79a4fcb633fb`；包含 PR #1614（Entry overview HIG）、PR #1616（overview 滚动与长词结构收敛）、PR #1618（Word structure 工具栏 tip）与版本提升 PR #1620。\n\n## 本次更新\n\n- Word structure / Origin 从词条顶部概览卡移到 Entry toolbar 的图书图标按钮，按钮提供 Show/Hide/Unavailable tooltip、选中态和可访问性语义。\n- 词头下方只保留考试大纲标签卡；词结构在锚定 tip/popover 中完整展示 Word formation、PIE roots、Related English words 与 Origin，并保留基础词查词。\n- Compact 模式通过 **Dictionary actions** 的 **Word Structure** 打开窗口内 tip，支持点击外部、Escape、切换词条和导航时自动关闭。\n- Entry overview 使用 Apple HIG 的中性标签胶囊、圆角卡片、细分隔和滚动行为；长词结构不再需要顶部卡片内的二次折叠控件。\n- 保留静态文件清单更新发现：已安装的四段式客户端通过 `Kocus-releases.json` / `Kocus-release.json` 发现并校验本版本，不调用 GitHub REST API。\n\n## 更新与兼容性\n\n- `v1.5.0` 继续保持 GitHub `latest`；`v1.0.40.11` 以非 latest 发布，静态索引和逐版本 manifest 可发现本版本。\n- 已安装的 `1.0.40.10` 及更早四段式客户端可从静态索引发现 `1.0.40.11`；升级后继续使用纯静态文件清单检查更新。\n- Windows 10 (1703+) 或 Windows 11 x64；应用数据位于 `%USERPROFILE%\\.kocus`。\n- 本次只发布 Windows x64 portable ZIP，不包含 MSI，也不是 Authenticode 签名构建；Windows SmartScreen 可能显示警告。\n\n## 构建与校验\n\n- 版本契约 `CURRENT_VERSION=1.0.40.11`、`CURRENT_BUILD_NUMBER=51`、bridge `1.5.0` 全部通过。\n- Windows GPUI lib `114/114`、no-default `19/19`、Clippy、fmt、kocus-application `230/230` 与 kocus-core-api `67/67` 测试通过。\n- Windows GNU release 交叉构建 `Kocus.exe`（`55,186,432` B，SHA-256 `8caf14968718fad885acd51407b051c01f02e9651dd92db8db42f33f95dcfa8c`）与 `kocus-updater.exe`（`6,806,093` B，SHA-256 `75c9a7f014346802b800e10360494266566b26082895f70f6eb1cdbf3c494dc9`）；两者分别为 Windows GUI/CUI subsystem 并导入 `winhttp.dll`。\n- `Kocus.exe` 含 `.rsrc`、ASCII 版本标记 `1.0.40.11` 与四套内置 MDX 名称；依赖树剔除 JVM/Kotlin/Compose/JNA/eframe/egui。\n- Portable ZIP 根目录为 `Kocus/`，`unzip -t` 通过，共 11 个文件；`Kocus-1.0.40.11-windows-x64.zip` 为 `41,845,640` B，SHA-256 `298d9229ff519c9ee1008555baacd04df73fc1a3b3b4d741b71eb3d4d3dec426`。\n- `Kocus/package-manifest.json` 绑定源提交 `897c93a31b359965a8d4fed0d76e79a4fcb633fb`、`source_dirty=false`、产品版本 `1.0.40.11`、release `1.0.40.11`、`migration_bridge=false`。\n",
+      "assets": [
+        {
+          "name": "Kocus-1.0.40.11-windows-x64.zip",
+          "size": 41845640,
+          "digest": "sha256:298d9229ff519c9ee1008555baacd04df73fc1a3b3b4d741b71eb3d4d3dec426",
+          "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.11/Kocus-1.0.40.11-windows-x64.zip"
+        },
+        {
+          "name": "Kocus-1.0.40.11-windows-x64.zip.sha256",
+          "size": 98,
+          "digest": "sha256:f213860766731287507fa04fbee421a8f8fa708ee9b1c3dbc0782f1ffe2a1b10",
+          "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.11/Kocus-1.0.40.11-windows-x64.zip.sha256"
+        },
+        {
+          "name": "Kocus-release.json",
+          "size": 3648,
+          "digest": "sha256:84cf58cdf7a9d62ba2796a4875129e6b39ebe27a0bbf9fa2cc1724311175327b",
+          "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.11/Kocus-release.json"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 376,
+          "digest": "sha256:abaf0a9532eb5cef54453deef6d8eae9179a8ae85f0815b412ca645893d69e51",
+          "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.11/SHA256SUMS"
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.40.10",
       "html_url": "https://github.com/Nea541/kocus-releases/releases/tag/v1.0.40.10",
       "body": "# Kocus 1.0.40.10 - Windows GPUI Static File-Manifest Update Fix\n\nKocus `1.0.40.10`（build `50`）是迁移桥 `v1.5.0` 之后的 Windows x64 portable stable release。本版本把更新检查改为只读静态文件清单，消除对 GitHub REST API 的回退与限流失败；同时包含词条详情 Word formation 行修复。\n\nSource: `Nea541/Kocus` `main` commit `77a488f5b98d41a302c6cb6185730e96056d19fa`；包含 PR #1606（词条构词行）、PR #1608（静态文件清单更新发现）与版本提升 PR #1610。\n\n## 本次更新\n\n- `Check for Updates…`、自动检查和前台补查只读取静态 `Kocus-releases.json` / `Kocus-release.json` 文件清单，不再调用 `api.github.com`。\n- 先直连 `raw.githubusercontent.com`，失败时仅使用静态 `github.com/.../raw/...` 重试，并保留 mirror-prefix 路由；静态 403 不再伪装为 API 限流，只有 429 才显示 rate limited。\n- `Kocus-releases.json` 可直接携带完整 release manifest 与资产 size/SHA-256，一次静态请求即可发现并校验安装包；旧 tag-only 索引仍通过静态 `Kocus-release.json` 兼容。\n- 四段式客户端只选择四段 release，三段式客户端只选择 `v1.5.0` 迁移桥，互不干扰。\n- 词条详情 Word formation 行修正为 `re- + build` / `teach + -er`，词缀改为静态中性胶囊，释义和词性变化放到第二行。\n\n## 更新与兼容性\n\n- `v1.5.0` 继续保持 GitHub `latest`；`v1.0.40.10` 以非 latest 发布，静态索引与逐版本 manifest 可发现本版本。\n- 已安装的 `1.0.40.8` / `1.0.40.9` 仍带旧 API fallback；如静态路径暂时不可用，旧客户端可能在更新前显示 rate limited，可直接从本 release 下载安装。升级到 `1.0.40.10` 后，后续检查使用纯静态文件清单。\n- Windows 10 (1703+) 或 Windows 11 x64；应用数据位于 `%USERPROFILE%\\.kocus`。\n- 本次只发布 Windows x64 portable ZIP，不包含 MSI，也不是 Authenticode 签名构建；Windows SmartScreen 可能显示警告。\n\n## 构建与校验\n\n- `node scripts/check-app-version.cjs --self-test`、`--expect 1.0.40.10`、`--print-version`、`--print-build`、`--print-bridge-version` — passed（`1.0.40.10`，build `50`，bridge `1.5.0`）。\n- `plutil -lint iosApp/src/Info.plist`、`plutil -lint macosApp/module.xcodeproj/project.pbxproj`、`release-windows.ps1 -Version 1.0.40.10 -ValidateOnly` 与迁移桥 `ValidateOnly` — passed。\n- `cargo test --manifest-path dictionary-engine/Cargo.toml --workspace --locked --offline -- --test-threads=1`、Windows GPUI lib `113/113`、`--no-default-features` `19/19`、Clippy、`cargo fmt --check` 与 `git diff --check` — passed。\n- Windows GNU release 交叉构建 `Kocus.exe`（Windows GUI subsystem，`51,651,584` B）与 `kocus-updater.exe`（Windows CUI subsystem，`6,809,944` B）— passed；`Kocus.exe` 导入 `winhttp.dll`、包含 `.rsrc`、版本字符串 `1.0.40.10` 与四套内置 MDX 名称；依赖树无 JVM/Kotlin/Compose/JNA/eframe/egui。\n- ZIP 根目录包含 `Kocus/Kocus.exe` 与 `Kocus/app/...`，`unzip -t` — passed，共 11 个文件；`Kocus-1.0.40.10-windows-x64.zip` 为 `40,819,436` B，SHA-256 `5bb67ca1e61d14464092c6be8e4ee35dfd06768065c5ee3e613d9dfdde49da55`。\n- `Kocus/package-manifest.json` 绑定源提交 `77a488f5b98d41a302c6cb6185730e96056d19fa`、`source_dirty=false`、产品版本 `1.0.40.10`、release `1.0.40.10`、`migration_bridge=false`。\n- 发布后核对：`v1.5.0` 仍为 latest、`v1.0.40.10` 位于 recent releases 首页、`Kocus-releases.json` 首项为 `v1.0.40.10` 且含完整清单与 digest、四个远端资产下载与校验和通过。\n",
@@ -587,37 +618,6 @@
           "size": 282,
           "digest": "sha256:b13baeaa22a15ffb367c5a82578dea2a30cf2ae89306bb3df57aad7800f14a03",
           "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.1.23/SHA256SUMS"
-        }
-      ]
-    },
-    {
-      "tag_name": "v1.1.22",
-      "html_url": "https://github.com/Nea541/kocus-releases/releases/tag/v1.1.22",
-      "body": "# Kocus 1.1.22 - Windows GPUI\n\nKocus `1.1.22`（构建号 `31`）的 Windows x64 portable stable release，包含输入粘贴、`Ctrl+Enter`、设置页视觉对齐，并修正 portable ZIP 根布局以支持旧客户端自动更新。\n\nSource: `Nea541/Kocus` `main` commit `33d9f0fe85eae9eddc32bcc8db9eb137ac2d2283`；包含 PR #1481、#1484、#1485、#1487 和 #1489。\n\n## 本次更新\n\n- GPUI Search 与 Translate 输入支持平台快捷键粘贴（Windows `Ctrl+V`），粘贴文本替换选区并保留多行内容。\n- Windows GPUI Translate 使用物理 Ctrl 状态兜底 `Ctrl+Enter`；即使 GPUI 修饰键快照漏掉 Ctrl，也能进入提交流程，带修饰键 Enter 不再被按钮抢占。\n- SwiftUI 与 GPUI 设置页按参考图对齐：彩色 36pt 图标块、64pt 导航行、36pt 圆形 Back、48pt 详情行、卡片外说明和组尾说明；修复深色 SwiftUI Form 背景矩形。\n- Portable ZIP 根目录固定为 `Kocus/Kocus.exe`，与 `kocus-updater.exe` 的原地替换协议一致，支持 `1.1.21 -> 1.1.22` 应用内更新。\n\n## 更新与兼容性\n\n- 现有 `1.1.21` Windows portable 客户端可在设置页点击 `Check for Updates…` 检测 `v1.1.22`，下载 `Kocus-1.1.22-windows-x64.zip`，校验 SHA-256 后替换 `Kocus/` 目录并重启。\n- 也可以手动下载 ZIP，解压后运行 `Kocus/Kocus.exe`。\n- Windows 10 (1703+) 或 Windows 11 x64；应用数据位于 `%USERPROFILE%\\.kocus`。\n- 本次只发布 Windows x64 portable ZIP，不包含 MSI，也不是 Authenticode 签名构建；Windows SmartScreen 可能显示警告。\n\n## 构建与校验\n\n- `node scripts/check-app-version.cjs --self-test` 与 `node scripts/check-app-version.cjs --expect 1.1.22` — passed。\n- `cargo test`：`kocus-application` 205/205、`windowsApp` GPUI lib 56/56、`windowsApp --no-default-features` 11/11、`kocus-platform-windows` 41/41 — passed。\n- Windows GNU release 交叉构建 `Kocus.exe`（GUI subsystem）与 `kocus-updater.exe`（CUI subsystem）— passed；PE 导入表与 `1.1.21` 一致，依赖树中无 JVM、Kotlin、Compose、JNA、eframe 或 egui。\n- ZIP 根目录包含 `Kocus/Kocus.exe` 与 `Kocus/app/...`，无版本号包装目录；`unzip -t` 与 PowerShell `ZipFile` 根布局复现 — passed。\n- `Kocus/package-manifest.json` 绑定源提交 `33d9f0fe85eae9eddc32bcc8db9eb137ac2d2283`，`source_dirty=false`。\n- `Kocus-1.1.22-windows-x64.zip`：61672996 B，SHA-256 `56c2dd5e145a338357d296239513e2ad6d0925c3b14bc28d0f7616e8e79d8ab1`。\n- `Kocus-release.json`、SHA-256 sidecar 与 `SHA256SUMS` — 生成并校验。\n- 真实 Windows 上的 `1.1.21 -> 1.1.22` 更新、粘贴、`Ctrl+Enter` 与设置页运行验收 — `not run`，由本次发布验收。\n\n",
-      "assets": [
-        {
-          "name": "Kocus-1.1.22-windows-x64.zip",
-          "size": 61672996,
-          "digest": "sha256:56c2dd5e145a338357d296239513e2ad6d0925c3b14bc28d0f7616e8e79d8ab1",
-          "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.1.22/Kocus-1.1.22-windows-x64.zip"
-        },
-        {
-          "name": "Kocus-1.1.22-windows-x64.zip.sha256",
-          "size": 95,
-          "digest": "sha256:efff900f534178642d9a4408973f5bd35e68daca6ed68dc9edfb36107efed3a9",
-          "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.1.22/Kocus-1.1.22-windows-x64.zip.sha256"
-        },
-        {
-          "name": "Kocus-release.json",
-          "size": 3511,
-          "digest": "sha256:c39fa8269d7386638ec66088584e271be5594712388d472aa2252acdec4a48b4",
-          "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.1.22/Kocus-release.json"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 282,
-          "digest": "sha256:48aaccc147081a520ae4d39b5b5a9052262b3f1d38240f885e7ae0e6c2075a47",
-          "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.1.22/SHA256SUMS"
         }
       ]
     }
