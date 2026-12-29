@@ -23,12 +23,12 @@ code, account data or secrets and is refreshed after each release.
 
 ### Current Windows release
 
-`Kocus 1.0.40.10` (build `50`) is the current normal Windows x64 portable release:
+`Kocus 1.0.40.11` (build `51`) is the current normal Windows x64 portable release:
 
-- Asset: [`Kocus-1.0.40.10-windows-x64.zip`](https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.10/Kocus-1.0.40.10-windows-x64.zip)
-- Size: `40,819,436` bytes
-- SHA-256: `5bb67ca1e61d14464092c6be8e4ee35dfd06768065c5ee3e613d9dfdde49da55`
-- The migration bridge `v1.5.0` remains GitHub Release `latest` for legacy 1.4.x clients; installed four-part clients discover `1.0.40.10` from the static release index and validate the asset against the manifest digest without calling GitHub REST API.
+- Asset: [`Kocus-1.0.40.11-windows-x64.zip`](https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.11/Kocus-1.0.40.11-windows-x64.zip)
+- Size: `41,845,640` bytes
+- SHA-256: `298d9229ff519c9ee1008555baacd04df73fc1a3b3b4d741b71eb3d4d3dec426`
+- The migration bridge `v1.5.0` remains GitHub Release `latest` for legacy 1.4.x clients; installed four-part clients discover `1.0.40.11` from the static release index and validate the asset against the manifest digest without calling GitHub REST API.
 
 The table below lists the original multi-platform 1.0.0 packages.
 
@@ -112,7 +112,7 @@ your own identity.
 
 Windows x64 portable releases are published as
 `Kocus-<MAJOR.MINOR.BUILD.REVISION>-windows-x64.zip`. The current Windows
-release is `1.0.40.10`; download it from the [Releases](../../releases) page or
+release is `1.0.40.11`; download it from the [Releases](../../releases) page or
 the direct link above. Extract the ZIP, verify its SHA-256, and run
 `Kocus/Kocus.exe`. Application data is stored under `%USERPROFILE%\.kocus`.
 No MSI or Authenticode-signed build is currently published.
