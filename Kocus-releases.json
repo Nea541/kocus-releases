@@ -26,8 +26,8 @@
         },
         {
           "name": "SHA256SUMS",
-          "size": 376,
-          "digest": "sha256:abaf0a9532eb5cef54453deef6d8eae9179a8ae85f0815b412ca645893d69e51",
+          "size": 288,
+          "digest": "sha256:71d4ea2a3baf81bcd28c9c27ff534b0259d75e0ff3040037160c6480696cd19c",
           "browser_download_url": "https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.11/SHA256SUMS"
         }
       ]
