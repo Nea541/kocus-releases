@@ -21,18 +21,23 @@ clients use its compact release entries and verified asset digests to discover
 and validate updates without calling GitHub REST API. It contains no source
 code, account data or secrets and is refreshed after each release.
 
-### Current Windows release
+### Current desktop release
 
-[Kocus 1.0.40.12 for Windows x64](https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.12/Kocus-1.0.40.12-windows-x64.zip) is the portable
-ZIP for build 52. This release simplifies the Translate toolbar, improves
-editing in narrow windows and updates sidebar navigation and icons.
+[Kocus 1.1.0.0, build 53](https://github.com/Nea541/kocus-releases/releases/tag/v1.1.0.0) adds study and resume for eight
+exam outlines. Translate shows its shortcut when ready. Dictionary follows
+internal MDX links to the original definitions.
 
-- The archive contains 41,786,812 bytes.
-- Its SHA-256 digest is `65924702849a7545b6e247e6eac2e5f50b32094a74766347457cac81c4400406`.
-- [Release notes and checksums](https://github.com/Nea541/kocus-releases/releases/tag/v1.0.40.12)
+| Download | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [Windows x64 portable ZIP](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/Kocus-1.1.0.0-windows-x64.zip) | 42,116,301 | `220a134a51cda0fe50cd1c8415f0740183ecc92fae9810bb783904c3d1fabc6b` |
+| [Apple silicon DMG](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/Kocus-1.1.0.0-macos-arm64.dmg) | 495,467,504 | `a977e9602949271521698636da56920af456bb900238db939fc484837cbda407` |
 
-Four-part clients discover this build through the static update index.
-GitHub Release `latest` remains on `v1.5.0` for older clients.
+[Checksums](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/SHA256SUMS) cover both packages, their
+individual checksums and the release manifest. Four-part clients discover
+this build through the static update index. GitHub Release `latest` stays
+on `v1.5.0` for older clients.
+
+### Historical packages
 
 The table below lists the original multi-platform 1.0.0 packages.
 
@@ -45,11 +50,11 @@ The table below lists the original multi-platform 1.0.0 packages.
 To download and verify from a terminal:
 
 ```sh
-curl -LO https://github.com/wyz541/kocus-releases/releases/download/v1.0.0/Kocus-1.0.0-macos-arm64.dmg
-shasum -a 256 Kocus-1.0.0-macos-arm64.dmg
+curl -LO https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/Kocus-1.1.0.0-macos-arm64.dmg
+shasum -a 256 Kocus-1.1.0.0-macos-arm64.dmg
 ```
 
-Compare the printed digest with the `sha256` column above. Use `sha256sum` on
+Compare the printed digest with the current desktop release table. Use `sha256sum` on
 Linux and Windows.
 
 ## Signing status
@@ -59,21 +64,18 @@ step before the app runs.
 
 | platform | signature | required step |
 | --- | --- | --- |
-| macOS | ad-hoc (`codesign --sign -`), no Developer ID, not notarized | right-click Open, or clear the quarantine bit |
+| macOS | ad hoc, no Developer ID or notarization | Check the DMG digest before opening it. |
+| Windows | unsigned portable ZIP | Verify the archive, then extract it. |
 | Android | Android debug signature, regenerated on each build | uninstall the previous build first |
 | iOS | none | re-sign with your own Apple ID first |
 
 ## macOS
 
-Apple silicon (arm64) only, macOS 11 or newer. There is no Intel slice.
-
-Gatekeeper blocks the first launch. Drag `Kocus.app` from the mounted image
-onto the `Applications` link. Then right-click the installed app, choose Open,
-and confirm in the dialog. If macOS still refuses, run
-`xattr -dr com.apple.quarantine /Applications/Kocus.app` once.
-
-The app bundles its own Java runtime. Import dictionaries (MDX/MDD) from the
-app's dictionary manager. Uninstalling leaves data in `~/.kmp-translator`.
+The [current desktop release](#current-desktop-release) requires an Apple
+silicon Mac running macOS 26 or later. Open the verified disk image and drag
+Kocus to Applications. macOS may restrict first launch because the app
+uses an ad hoc signature. The native SwiftUI app includes its offline
+translation model. Manage MDX and MDD dictionaries in the app.
 
 ## Android
 
@@ -112,7 +114,7 @@ your own identity.
 
 ## Windows
 
-Download the [current Windows release](#current-windows-release), verify its
+Download the [current desktop release](#current-desktop-release), verify its
 SHA-256 digest, extract the ZIP and run `Kocus/Kocus.exe`. Application data
 is stored under `%USERPROFILE%\.kocus`. This portable build is unsigned.
 There is no MSI for this version.
