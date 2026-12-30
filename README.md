@@ -23,19 +23,20 @@ code, account data or secrets and is refreshed after each release.
 
 ### Current desktop release
 
-[Kocus 1.1.0.0, build 53](https://github.com/Nea541/kocus-releases/releases/tag/v1.1.0.0) adds study and resume for eight
-exam outlines. Translate shows its shortcut when ready. Dictionary follows
-internal MDX links to the original definitions.
+[Windows 1.1.0.1, build 54](https://github.com/Nea541/kocus-releases/releases/tag/v1.1.0.1) refines the edge of the
+selection popover and the dictionary card opened from Translate. The frame
+tracks the visible client area as the panel changes size or moves across displays.
+[macOS 1.1.0.0, build 53](https://github.com/Nea541/kocus-releases/releases/tag/v1.1.0.0) remains the current Apple silicon release.
 
 | Download | Bytes | SHA-256 |
 | --- | ---: | --- |
-| [Windows x64 portable ZIP](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/Kocus-1.1.0.0-windows-x64.zip) | 42,116,301 | `220a134a51cda0fe50cd1c8415f0740183ecc92fae9810bb783904c3d1fabc6b` |
-| [Apple silicon DMG](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/Kocus-1.1.0.0-macos-arm64.dmg) | 495,467,504 | `a977e9602949271521698636da56920af456bb900238db939fc484837cbda407` |
+| [Windows x64 portable ZIP · 1.1.0.1](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.1/Kocus-1.1.0.1-windows-x64.zip) | 42,106,694 | `e21435c1503664fe4e7e28222473ab20642e2a92b97ca07bd45cbff657d3a763` |
+| [Apple silicon DMG · 1.1.0.0](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/Kocus-1.1.0.0-macos-arm64.dmg) | 495,467,504 | `a977e9602949271521698636da56920af456bb900238db939fc484837cbda407` |
 
-[Checksums](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/SHA256SUMS) cover both packages, their
-individual checksums and the release manifest. Four-part clients discover
-this build through the static update index. GitHub Release `latest` stays
-on `v1.5.0` for older clients.
+[Windows checksums](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.1/SHA256SUMS) · [macOS checksums](https://github.com/Nea541/kocus-releases/releases/download/v1.1.0.0/SHA256SUMS)
+
+Four-part clients use the static index to find the most recent package for
+their platform. GitHub Release `latest` stays on `v1.5.0` for older clients.
 
 ### Historical packages
 
