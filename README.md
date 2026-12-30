@@ -23,12 +23,16 @@ code, account data or secrets and is refreshed after each release.
 
 ### Current Windows release
 
-`Kocus 1.0.40.11` (build `51`) is the current normal Windows x64 portable release:
+[Kocus 1.0.40.12 for Windows x64](https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.12/Kocus-1.0.40.12-windows-x64.zip) is the portable
+ZIP for build 52. This release simplifies the Translate toolbar, improves
+editing in narrow windows and updates sidebar navigation and icons.
 
-- Asset: [`Kocus-1.0.40.11-windows-x64.zip`](https://github.com/Nea541/kocus-releases/releases/download/v1.0.40.11/Kocus-1.0.40.11-windows-x64.zip)
-- Size: `41,845,640` bytes
-- SHA-256: `298d9229ff519c9ee1008555baacd04df73fc1a3b3b4d741b71eb3d4d3dec426`
-- The migration bridge `v1.5.0` remains GitHub Release `latest` for legacy 1.4.x clients; installed four-part clients discover `1.0.40.11` from the static release index and validate the asset against the manifest digest without calling GitHub REST API.
+- The archive contains 41,786,812 bytes.
+- Its SHA-256 digest is `65924702849a7545b6e247e6eac2e5f50b32094a74766347457cac81c4400406`.
+- [Release notes and checksums](https://github.com/Nea541/kocus-releases/releases/tag/v1.0.40.12)
+
+Four-part clients discover this build through the static update index.
+GitHub Release `latest` remains on `v1.5.0` for older clients.
 
 The table below lists the original multi-platform 1.0.0 packages.
 
@@ -37,8 +41,6 @@ The table below lists the original multi-platform 1.0.0 packages.
 | macOS (Apple silicon) | `Kocus-1.0.0-macos-arm64.dmg` | 634757766 | `33feddd1543de5d5aebc49bad332905f55b359b3c4f9177774f5f46657b84f52` |
 | Android (arm64-v8a) | `Kocus-1.0.0-android-arm64.apk` | 539920864 | `183f7f67cd8fb3b7c58766af02ee734e84cee783e919693f455e6246914f07d9` |
 | iOS (arm64 device) | `Kocus-1.0.0-ios-arm64.ipa` | 511639201 | `711bb302c6317176a34e74d2914f82e9f8abaf11a877fe18b6ff7c8e5c9b5e7d` |
-
-There is no Windows package yet. See [Windows](#windows) below.
 
 To download and verify from a terminal:
 
@@ -110,9 +112,7 @@ your own identity.
 
 ## Windows
 
-Windows x64 portable releases are published as
-`Kocus-<MAJOR.MINOR.BUILD.REVISION>-windows-x64.zip`. The current Windows
-release is `1.0.40.11`; download it from the [Releases](../../releases) page or
-the direct link above. Extract the ZIP, verify its SHA-256, and run
-`Kocus/Kocus.exe`. Application data is stored under `%USERPROFILE%\.kocus`.
-No MSI or Authenticode-signed build is currently published.
+Download the [current Windows release](#current-windows-release), verify its
+SHA-256 digest, extract the ZIP and run `Kocus/Kocus.exe`. Application data
+is stored under `%USERPROFILE%\.kocus`. This portable build is unsigned.
+There is no MSI for this version.
